@@ -83,7 +83,7 @@ Note how the EME handles the charging alone until 16A is indicated by the EVSE. 
 
 The goal of the project is to be able to connect the car to a common 3-phase 16A charger and then charge with 2x16A (well, according to the table above, 15A+16A). However to convince the car to do that, we have to send a higher current indication to the car than presented from the charger. When the charger indicates 16A, we should indicate 32A to the car. So we need to intercept the CP and PP control signals in the charging socket to "fix" the signals.
 
-The first conclusion from the table above is that we need to double the current indication from 16A to 32A to get the car to pull current from both chargers. However, we can't simply double the current indicated by the EVSE, as the current isn't split between the units before the car wants to pull more than 15A. So if we have a three-phase, 12A EVSE and double the current indication to 24A, we might risk that the car pulls 1x15A given charge current reduction due to a high battery SOC.
+The first conclusion from the table above is that we need to double the current indication from 16A to 32A to get the car to pull current from both chargers. However, we can't simply double the current indicated by the EVSE, as the current isn't split between the units before the car wants to pull more than 15A. So if we have a three-phase, 12A EVSE and double the current indication to 24A, we might risk that the car pulls 1x15A given charge current reduction due to a high battery SOC. That would blow a fuse.
 
 The end result is that we need to pass all currents <16A to the car as-is, but when the EVSE current indication reaches 16A, we can safely double it to 32A.
 
