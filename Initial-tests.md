@@ -83,6 +83,19 @@ Note how the EME handles the charging alone until 16A is indicated by the EVSE. 
 
 The goal of the project is to be able to connect the car to a common 3-phase 16A charger and then charge with 2x16A (well, according to the table above, 15A+16A). However to convince the car to do that, we have to send a higher current indication to the car than presented from the charger. When the charger indicates 16A, we should indicate 32A to the car. So we need to intercept the CP and PP control signals in the charging socket to "fix" the signals.
 
-The first conclusion from the table above is that we need to double the current indication from 16A to 32A to get the car to pull current from both chargers. However, we can't simply double the current indicated by the EVSE, as the current isn't split between the units before the car wants to pull more than 16A. So if we have a three-phase, 12A EVSE and double the current indication to 24A, we might risk that the car pulls 1x15A (if the battery SOC is sufficiently high).
+The first conclusion from the table above is that we need to double the current indication from 16A to 32A to get the car to pull current from both chargers. However, we can't simply double the current indicated by the EVSE, as the current isn't split between the units before the car wants to pull more than 15A. So if we have a three-phase, 12A EVSE and double the current indication to 24A, we might risk that the car pulls 1x15A given charge current reduction due to a high battery SOC.
 
-So the end result is that we need to pass all currents <16A to the car as-is, but when the EVSE current indication reaches 16A, we can safely double it to 32A.
+The end result is that we need to pass all currents <16A to the car as-is, but when the EVSE current indication reaches 16A, we can safely double it to 32A.
+
+# Second test
+Another thing we needed to test was caused by the fact that we still wanted the car to be able to charge from a single phase EVSE. If the KLE is connected to phase #2 in the type 2 connector on a single-phase EVSE, there will be no AC supply to the KLE; only the EME would have AC supply. We needed to ensure that this wouldn't cause a charging error.
+
+So we set out to try this: We connected power to the EME but not the KLE to see the car's reaction to this situation. Luckily no charging error was presented in the dashboard. The car pulled as much power as allowed by the EVSE and possible by the EME. EVSE current indications above 15A just resulted in the EME pulling 15A. When the KLE was connected to power (even in the same charging session), the power draw reverted to the table above.
+
+# Second test conclusion
+Luckily, the car presents no error in the dashboard if the KLE is disconnected. So we don't need to add a contactor to switch the KLE between the first and the second phases depending on whether we have access to one or three phases. However we discovered one small pitfall: When the KLE has no power during charging, it internally logs an error condition called "implausible voltage". It doesn't prevent charging, but a BMW dealer might wrongly conclude that there's a KLE error to fix. It should be possible to clear the error with a ODB error code reader; it is certainly possible with the BMW ISTA+ diagnostics software. Probably best to inform the dealership when the car is in for service.
+
+As suggested, an alternative solution would be to install a contactor that can switch the KLE power between phase 1 (same as EME) and phase 2. Then it would be needed to sense the phase 2 voltage and pull the contactor accordingly. I decided to live with the logged errors, as I almost always charge on a three-phase EVSE.
+
+# Overall test conclusion
+All in all, the tests indicated a "go" for the project. The requirements for the electronics were given (indicate 32A charging to the car whenever the EVSE indicates 16A or more), and luckily we avoided having to add a contactor as charging continues to work even if the KLE has no power connection.
