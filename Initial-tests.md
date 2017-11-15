@@ -85,7 +85,7 @@ The goal of the project is to be able to connect the car to a common 3-phase 16A
 
 The first conclusion from the table above is that we need to double the current indication from 16A to 32A to get the car to pull current from both chargers. However, we can't simply double the current indicated by the EVSE, as the current isn't split between the units before the car wants to pull more than 15A. So if we have a three-phase, 12A EVSE and double the current indication to 24A, we might risk that the car pulls 1x15A given charge current reduction due to a high battery SOC. That would blow a fuse.
 
-The end result is that we need to pass all currents <16A to the car as-is, but when the EVSE current indication reaches 16A, we can safely double it to 32A.
+The end result is that we need to pass all currents <16A to the car as-is, but when the EVSE current indication reaches 16A, we can safely double it to 32A. So we can only charge on two phases on 16A EVSEs, but it's still an improvement.
 
 # Second test
 Another thing we needed to test was caused by the fact that we still wanted the car to be able to charge from a single phase EVSE. If the KLE is connected to phase #2 in the type 2 connector on a single-phase EVSE, there will be no AC supply to the KLE; only the EME would have AC supply. We needed to ensure that this wouldn't cause a charging error.
