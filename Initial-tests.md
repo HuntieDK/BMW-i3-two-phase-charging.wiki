@@ -76,3 +76,6 @@ The EVSE was connected to a power meter so we could measure the current drawn on
 | 8 | 7.6 |  |
 | 7 | 6.7 |  |
 | 6 | 5.7 |  |
+
+Note how the EME handles the charging alone until 16A is indicated by the EVSE. For larger currents, the EME and KLE pulls about the same current each (although the EME never goes above 15A, so the maximal charge current is actually 31A, not 32A). When the current decreases again, the EME takes over the whole job when the EVSE indicates less than 12A, so there's a hysteresis when the indicated power goes up and down.
+
