@@ -2,3 +2,5 @@ Initially, we needed to establish how the two charging units (KLE/EME) worked to
 
 Here's how the standard AC charging connections are wired:
 
+[[/images/Standard wiring.jpg|Standard wiring]]
+
