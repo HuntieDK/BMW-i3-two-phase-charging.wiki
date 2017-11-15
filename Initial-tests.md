@@ -22,7 +22,7 @@ The long half of the test cable was connected to a blue 16A CCE plug to allow a 
 The EVSE was connected to a power meter so we could measure the current drawn on each phase (EME/KLE) for each setting on the EVSE. We started out at 6A, increased to 32A, then decreased to 6A again. The drawn currents can be seen in this table:
 
 | EVSE current indication (A) | EME current (A) | KLE current (A) |
-| --- | --- | --- |
+| ---: | ---: | ---: |
 | 6 | 5.7 |  |
 | 7 | 6.7 |  |
 | 8 | 7.6 |  |
