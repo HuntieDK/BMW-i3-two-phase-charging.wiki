@@ -16,3 +16,5 @@ Note that the connectors have two control wire connections in addition to the AC
 [[/images/Test cable.jpg|Test cable]]
 
 The long half of the test cable was connected to a blue 16A CCE plug to allow a separate power feed. We removed the interconnector wire from the EME end and connected our test cable instead, thus allowing us to feed an alternate power phase to the EME. For the test, we used a three-phase EVSE and made a separate connection from one of the unused phases to a 16A CEE socket connected to the test cable. The EVSE was based on a Viridian/Mainpine controller and set up so the charge current could be changed in 1A steps from 6A to 32A.
+
+[[/images/EVSE test connection.jpg|EVSE test connection]]
