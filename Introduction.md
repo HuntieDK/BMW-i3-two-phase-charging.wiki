@@ -25,3 +25,4 @@ The newer i3 versions (that are available with 94Ah battery) can be equipped wit
 After a lot of initial tests, I decided to develop a modification for my '15 i3 Rex so it could charge from two 16A phases. It is accomplished by splitting the supply for the two charger units (KLE/EME), feeding them from two separate phases. The modification details will be described in this WIKI.
 
 
+| [[Next: Initial tests|Initial tests]] |
