@@ -13,6 +13,7 @@ As standard, the CP and PP signals are routed from the charge port to the unit c
 The thin, black LIM connection cable contains a ground wire (unisolated/brown), CP signal (white) and PP signal (white/brown).
 
 We needed to cut the signal cable between the LIM plug and charge port, extend the ends and connect them to the needed electronics. The standard wiring schematics looks like this:
+[[/images/Control signal schematics standard.png|Control signal schematics standard]]
 
 We needed to change it tho look like this:
 
