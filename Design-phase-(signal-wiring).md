@@ -7,7 +7,6 @@ The PP signal is used by the car to determine that a charge plug is inserted, an
 One more thing had be taken into account when designing the wiring: The CCS DC charging system uses power line communications to create an IP based network between car and charger, allowing for more advanced communication. The signal is interposed on the CP and ground lines. We can't interfere with this signal, as we then wouldn't be able to DC charge the car any more.
 
 As standard, the CP and PP signals are routed from the charge port to the unit called "LIM" (charge interface). The LIM does all the communication with the connected EVSE/charger. The LIM is located under the rear right panel to the left of the charge port:
-
 [[/images/LIM.jpg|LIM placement and wiring]]
 
 The thin, black LIM connection cable contains a ground wire (unisolated/brown), CP signal (white) and PP signal (white/brown).
