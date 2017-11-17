@@ -25,3 +25,15 @@ The standard setup in the car on the AC side looked like this:
 And we wanted to change it to this:
 
 [[/images/AC schematics modified.png|AC schematics modified]]
+
+Note that the one-phase cabling uses these colors:
+* Brown = Neutral
+* Red = Live
+
+While the three-phase cabling uses these colors (which are European standard):
+* Blue = Neutral
+* Brown = Live phase 1
+* Black = Live phase 2
+* Gray = Live phase 3
+
+As can be seen, the EME and KLE share the neutral connection. The EME gets live from phase 1, while KLE gets live from phase 2. As phase 1 is always present on chargers, the EME will always have AC. The KLE won't have AC on single-phase chargers.
