@@ -18,7 +18,10 @@ So the job was laid out. From parts, splice a cable that sends phase 1 from the 
 
 We decided to be able to restore the car to the original configuration, ie. we would like to retain the original cabling. The existing test cable could be spliced to the 3-phase cable assembly for the EME connection. The plug from the other end of the test cable would be needed as a blind plug for the KLE output socket (to keep KLE happy to have both plugs installed). The connection to the KLE could be made from cable the assembly we unsuccessfully bought for "pin transfusion" mentioned above.
 
-So the old "setup" in the car on the AC side looked like this:
+The standard setup in the car on the AC side looked like this:
+
+[[/images/AC schematics standard.png|AC schematics standard]]
 
 And we wanted to change it to this:
 
+[[/images/AC schematics modified.png|AC schematics modified]]
