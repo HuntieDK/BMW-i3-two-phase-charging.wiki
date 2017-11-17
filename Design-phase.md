@@ -16,7 +16,7 @@ As it was deemed almost impossible to add the missing pin in a mechanically stab
 
 So the job was laid out. From parts, splice a cable that sends phase 1 from the charge socket to the EME, phase 2 to the KLE, and leave the phase 3 unused.
 
-I decided to be able to restore the car to the original configuration, ie. I would like to retain the original cabling. The existing test cable could be spliced to the 3-phase cable assembly for the EME connection. The plug from the other end of the test cable would be needed as a blind plug for the KLE output socket (to keep KLE happy to have both plugs installed). The connection to the KLE could be made from cable the assembly we unsuccessfully bought for "pin transfusion" mentioned above.
+We decided to be able to restore the car to the original configuration, ie. we would like to retain the original cabling. The existing test cable could be spliced to the 3-phase cable assembly for the EME connection. The plug from the other end of the test cable would be needed as a blind plug for the KLE output socket (to keep KLE happy to have both plugs installed). The connection to the KLE could be made from cable the assembly we unsuccessfully bought for "pin transfusion" mentioned above.
 
 So the old "setup" in the car on the AC side looked like this:
 
