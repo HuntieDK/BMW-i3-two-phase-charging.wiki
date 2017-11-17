@@ -37,3 +37,5 @@ While the three-phase cabling uses these colors (which are European standard):
 * Gray = Live phase 3
 
 As can be seen, the EME and KLE share the neutral connection. The EME gets live from phase 1, while KLE gets live from phase 2. As phase 1 is always present on chargers, the EME will always have AC. The KLE won't have AC on single-phase chargers.
+
+[[Next: Design phase (signal wiring)|Design phase (signal wiring)]]
