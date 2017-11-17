@@ -10,7 +10,7 @@ We decided to dismantle the charge port to determine if adding a pin in the exis
 
 We even acquired the cheapest charge port cable kit (single-phase type 2, no DC, BMW part #61126828063) to see if a pin could be moved; sadly it couldn't.
 
-As it was deemed almost impossible to add the missing pin in a mechanically stable way, we looked for other options. Luckily, the newer i3 models can be delivered with 3-phase type-2 charging, and thus has a socket equipped with all pins. We ended up bying the charging cable set for the 3-phase-capable i3, BMW part # 61129396545. Luckily the housing was compatible with the old socket, allowing us to connect the DC pins from the old socket in the new, retaining the AC part from the new socket. The cable set looks like this:
+As it was deemed almost impossible to add the missing pin in a mechanically stable way, we looked for other options. Luckily, the newer i3 models can be delivered with 3-phase type-2 charging, and thus have a socket equipped with all pins. We ended up bying the charging cable set for the 3-phase-capable i3, BMW part # 61129396545. Luckily the housing was compatible with the old socket, allowing us to connect the DC pins from the old socket in the new, retaining the AC part from the new socket. The cable set looks like this (we actually don't need the DC wires):
 
 [[/images/Three phase cable set.jpg|Three phase cable set]]
 
