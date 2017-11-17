@@ -8,3 +8,5 @@ One more thing must be taken into account when designing this wiring: The CCS DC
 
 As standard, the CP and PP signals are routed from the charge port to the unit called "LIM" (charge interface). The LIM does all the communication with the connected EVSE/charger. The LIM is located under the rear right panel to the left of the charge port:
 
+[[/images/LIM.jpg|LIM placement and wiring]]
+
