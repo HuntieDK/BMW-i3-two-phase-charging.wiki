@@ -16,6 +16,7 @@ We needed to cut the signal cable between the LIM plug and charge port, extend t
 [[/images/Control signal schematics standard.png|Control signal schematics standard]]
 
 We needed to change it tho look like this:
+[[/images/Control signal schematics modified.png|Control signal schematics modified]]
 
 Preferably we wanted the electronics to be placed inside the passenger cabin for easy access. We found out that there's a lot of free space under the rear seat, so we decided to place the electronics there.
 
