@@ -8,3 +8,21 @@ The schematics can be found in the repository; there's a PDF version available h
 
 The design was based around an ATtiny84 processor which has sufficient numbers of ports and timers for the job. The software was written in the Arduino framework using the ATtinyCore repository available here on github.
 
+## Power supply
+The top left corner of the schematics contains the power supply for the design. The positive side of J1 is connected to the fuse box in the car, feeding 12V permanently to the design. The CP signal (PWM) from the EVSE (J2 pin 3) is fed through L1/D4 and smoothed by C1. When a PWM signal is applied to the charging socket, T3 and T2 conducts, and the whole circuit springs to life. When no charger/EVSE is connected, there's no positive voltage on the CP pin, and the electronics shuts off. L1 works as a low-pass filter, so the high-frequency PLC signal isn't shorted by C1.
+
+When powered on, the 12V from the car battery feeds through to IC2, which is a switch-mode 5V regulator. The 5V bus powers most of the electronics.
+
+IC4 is a boost converter that generates a stabilized +/-12V from 5V. This is needed for generating a PWM CP signal for the car when not DC charging.
+
+## PP signal handling
+The bottom left corner of the schematics contains some FETs and some OPamps to interface with the PP line from the charge plug and the PP line going to the LIM.
+
+When a charge cable is present in the charge socket, the plug presents a resistor between the PP line and ground. The resistor is measured by forming a voltage divider between it and R2. Assume for now that T1 is conducting. We can then measure the resulting voltage on the EVSE/charger side PP pin (J2 pin 6). The voltage is fed through to the dual comparator IC5 and compared to a voltage ladder (R13,14,15). As a result, T6 conducts if a resistor of 1500Ω or less is detected in the charging cable. Furthermore, if the resistor is 680Ω or less, T5 conducts as well.
+
+The resistors R9 and R11 are used to present a PP resistor to the car's LIM. When the charging cable's PP resistor is 1500Ω, T6 conducts alone, thus connecting R11 to ground. The car's LIM sees this PP resistance through J2 pin 4 and knows that it must limit the charge current to 13A at most (as a 1500Ω resistor indicates a 1.5mm² cable).
+
+When the charging cable's PP resistor is 680Ω or below, T5+T6 conducts together, thus putting R9 and R11 in parallel, equaling 220Ω. This indicates to the car that the cable is 6mm² and able to support 32A (even if the cable itself has a 680Ω resistor for a 2.5mm² cable). But that's OK, as we know the current of each phase won't be larger than 16A. Remember that the whole point of the electronics is to tell the car to pull 32A = 2x16A whenever at least 16A is available.
+
+In this way, we present a 220Ω resistor to the car when the charging cable has a 220Ω or 680Ω resistor, and 1500Ω when the cable has a 1500Ω resistor.
+
