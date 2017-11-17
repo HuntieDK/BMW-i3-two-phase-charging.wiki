@@ -6,4 +6,5 @@ I won't go through all the prototype iterations, but instead describe the final 
 
 The schematics can be found in the repository; there's a PDF version available here: ....
 
-The design is based around an ATtiny84 processor which has sufficient numbers of ports and timers for the job.
+The design was based around an ATtiny84 processor which has sufficient numbers of ports and timers for the job. The software was written in the Arduino framework using the ATtinyCore repository available here on github.
+
