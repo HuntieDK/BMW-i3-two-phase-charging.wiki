@@ -100,4 +100,4 @@ As suggested, an alternative solution would be to install a contactor that can s
 # Overall test conclusion
 All in all, the tests indicated a "go" for the project. The requirements for the electronics were given (indicate 32A charging to the car whenever the EVSE indicates 16A or more), and luckily we avoided having to add a contactor as charging continues to work even if the KLE has no power connection.
 
-[[Next: Design phase|Design phase]]
+[[Next: Design phase (AC wiring)|Design phase (AC wiring)]]
