@@ -4,7 +4,7 @@ Especially the compatibility with DC charging (powerline communication) proved t
 
 I won't go through all the prototype iterations, but instead describe the final design.
 
-The schematics can be found in the repository; there's a PDF version available here: ....
+The schematics can be found in the repository; there's a PDF version available here: [[BMW i3 two-phase charging|https://github.com/HuntieDK/BMW-i3-two-phase-charging/raw/master/Circuit/BMW%20i3%20two-phase%20charging.pdf]]
 
 The design was based around an ATtiny84 processor which has sufficient numbers of ports and timers for the job. The software was written in the Arduino framework using the ATtinyCore repository available here on github.
 
