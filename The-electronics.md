@@ -26,3 +26,4 @@ When the charging cable's PP resistor is 680Ω or below, T5+T6 conducts together
 
 In this way, we present a 220Ω resistor to the car when the charging cable has a 220Ω or 680Ω resistor, and 1500Ω when the cable has a 1500Ω resistor.
 
+Let's just get back to IC1 and T1. They measure the voltage that the car's LIM uses to measure R9/R11. When active, the car uses the same way of detecting the PP resistor: A voltage divider with a 300Ω resistor connected to 5V. We measured that at a very early stage of testing. We only supply 5V to the charge cable's PP resistor when the car itself is probing our internal PP resistors by applying voltage.
