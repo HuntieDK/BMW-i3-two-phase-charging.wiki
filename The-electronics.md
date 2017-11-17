@@ -27,3 +27,5 @@ When the charging cable's PP resistor is 680Ω or below, T5+T6 conducts together
 In this way, we present a 220Ω resistor to the car when the charging cable has a 220Ω or 680Ω resistor, and 1500Ω when the cable has a 1500Ω resistor.
 
 Let's just get back to IC1 and T1. They measure the voltage that the car's LIM uses to measure R9/R11. When active, the car uses the same way of detecting the PP resistor: A voltage divider with a 300Ω resistor connected to 5V. We measured that at a very early stage of testing. We only supply 5V to the charge cable's PP resistor when the car itself is probing our internal PP resistors by applying voltage.
+
+The reason for this has to do with DC charging. Unlike a normal EVSE, a CCS DC charger monitors the voltage on the PP pin. It is an error indication if the car drops the voltage on the PP pin, and the charger must shut down the DC current immediately. Without T1, the PP signal would be held against 5V even if the car pulled the PP pin low on the LIM. So it is a safety precaution that lets the CCS communication follow the standard.
