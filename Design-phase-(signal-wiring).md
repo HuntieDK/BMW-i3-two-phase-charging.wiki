@@ -22,3 +22,5 @@ Preferably we wanted the electronics to be placed inside the passenger cabin for
 As the CP/ground wires carry the powerline communication signal (up to 30MHz), we're best off using shielded cable. We decided to use a length of shielded CAT6 ethernet patch cable (about 2m), using two shielded pairs for the LIM and charge socket connections (one pair for each connection, running the CP and PP signals through the two wires in the pair). The rest of the wires would be grounded. The RJ45 connector would be kept in one end of the cable for easy connection to the electronics. The other end would be connected to the split LIM connection cable with a waterproof connector.
 
 The cable could be routed from underneath the seat behind the trims inside the right side of the car. Under the right side trim, there's an air vent where the cable could be fed out to the LIM (see picture above). The vent turned out to contain a simple one-way valve (a rubber flap), so later on we decided to drill a hole in the body instead, allowing the cable to be fed out through a fitting (thus not obstructing the vent). More about this later.
+
+[[Next: The electronics|The electronics]]
