@@ -64,3 +64,5 @@ The circuit transforms the PP signal so that a 16A cable will look to the LIM as
 
 # PCB design
 The circuit and PCB designs are both created in KiCad and available in the repo. Some custom component layouts have been added and is taken from the KiCad library also provided.
+
+[[Next: The firmware|The firmware]]
