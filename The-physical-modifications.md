@@ -21,6 +21,9 @@ The three-phase assembly had the DC cabling removed. The ground wire from the DC
 The DC pins and cable can then be removed - note that a five-point "tamper proof" torx bit is needed for this:
 [[/images/Remove DC part.jpg|Remove DC part]]
 
+Finally the three-phase cable was cut to length and outer insulation removed:
+
+
 ### Splicing
 
 We took great care to ensure good splicing quality and keeping the splicing water-proof. For splicing, we used 6mm2 glue-sealed butt splice connectors from TE (TE part # DS-10-12-RS / RS part # 533-651). These are spliced first, then shrinked with a hot air gun to create a waterproof glued seal. A large set of crimp pliers is necessary.
