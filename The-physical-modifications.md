@@ -8,7 +8,7 @@ First step was cutting the purchased parts to length. The box-shaped three-phase
 We decided to make the splice approximately here:
 [[/images/Cable lineup.jpg|Cable lineup]]
 
-As can be seen, we lined up the KLE/EME connector cables next to the AC part of the new 3-phase assembly. The spliced cable + connectors should end up being as close to the same length as the three-phase AC cable was with connector. It must be at least that length to reach from carge port to KLE/EME, but preferably not much longer, as extra cable will be difficult to find room for.
+As can be seen, we lined up the KLE/EME connector cables next to the AC part of the new 3-phase assembly. The spliced cable + connectors should end up being as close to the same length as the three-phase AC cable was with connector. It must be at least that length to reach from charge port to KLE/EME, but preferably not much longer, as extra cable will be difficult to find room for.
 
 With the length of the test cable given, we cut the EME cable to the same length, and cut the three-phase cable to be 85cm measured from the black block in the charge socket end. We didn't measure the old test cable but it was cut appx. 8cm from one of the end plugs.
 
