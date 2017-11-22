@@ -12,21 +12,19 @@ As can be seen, we lined up the KLE/EME connector cables next to the AC part of 
 
 With the length of the test cable given, we cut the EME cable to the same length, and cut the three-phase cable to be 85cm measured from the black block in the charge socket end. We didn't measure the old test cable but it was cut appx. 8cm from one of the end plugs.
 
-The KLE- and EME connector cables had the outer insulation removed, and they were held together by a strip:
-[[/images/EME KLE connectors.jpg|EME- and KLE connectors]]
-
 The three-phase assembly had the DC cabling removed. The ground wire from the DC cabling had to be cut to separate them:
 [[/images/Dismantle 3-phase assembly.jpg|Dismantle 3-phase assembly]]
 
 The DC pins and cable can then be removed - note that a five-point "tamper proof" torx bit is needed for this:
 [[/images/Remove DC part.jpg|Remove DC part]]
 
-Finally the three-phase cable was cut to length and outer insulation removed:
-
 
 ### Splicing
 
-We took great care to ensure good splicing quality and keeping the splicing water-proof. For splicing, we used 6mm2 glue-sealed butt splice connectors from TE (TE part # DS-10-12-RS / RS part # 533-651). These are spliced first, then shrinked with a hot air gun to create a waterproof glued seal. A large set of crimp pliers is necessary.
+We took great care to ensure good splicing quality and keeping the splicing water-proof. For splicing, we used 6mm2 glue-sealed butt splice connectors from TE (TE part # DS-10-12-RS / RS part # 533-651). These are spliced first, then shrinked with a hot air gun to create a waterproof glued seal. A large set of crimp pliers is necessary. Also we used a double layer of of 16mm ø glue-wall crimp 
+
+The KLE- and EME connector cables had the outer insulation removed, and they were held together by a strip:
+[[/images/EME KLE connectors.jpg|EME- and KLE connectors]]
 
 
 
