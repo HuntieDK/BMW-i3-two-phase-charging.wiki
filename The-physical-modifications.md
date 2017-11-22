@@ -15,9 +15,9 @@ With the length of the test cable given, we cut the EME cable to the same length
 The KLE- and EME connector cables had the outer insulation removed, and they were held together by a strip:
 [[/images/EME KLE connectors.jpg|EME- and KLE connectors]]
 
-
-
 The three-phase assembly had the DC cabling removed. The ground wire from the DC cabling had to be cut to separate them:
+[[/images/Dismantle 3-phase assembly.jpg|Dismantle 3-phase assembly]]
+
 
 The three-phase AC was cut to a length of 85cm measured from the black block, and 7cm of outer insulation was removed:
 
