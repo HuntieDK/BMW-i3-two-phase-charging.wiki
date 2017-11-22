@@ -17,6 +17,7 @@ The KLE- and EME connector cables had the outer insulation removed, and they wer
 
 The three-phase assembly had the DC cabling removed. The ground wire from the DC cabling had to be cut to separate them:
 [[/images/Dismantle 3-phase assembly.jpg|Dismantle 3-phase assembly]]
+[[/images/Remove DC part.jpg|Remove DC part]]
 
 
 The three-phase AC was cut to a length of 85cm measured from the black block, and 7cm of outer insulation was removed:
