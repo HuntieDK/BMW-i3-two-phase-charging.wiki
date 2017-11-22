@@ -3,7 +3,19 @@
 We started out creating the new spliced cable assembly. We wanted it to work like this:
 [[/images/AC schematics modified.png|AC schematics modified]]
 
-First step was cutting the purchased parts to length. The cable ends connecting to the KLE and EME were cut to length at appx. 55cm from open plug end and insulation cut back appx. 5cm so we had a little length to work with:
+First step was cutting the purchased parts to length. The box-shaped three-phase plug of the new cable assembly was cut off close to the plug. We laid up the cables in parallel to determine where to cut them. A decision was made to make the splice as far away from the KLE and EME connectors as possible, as the EME sits on the moving motor assembly. Having the splice in the right side of the engine bay also keeps it in good distance from the hot REX exhaust system (which sits inside the left side of the bumper).
+
+We decided to make the splice approximately here:
+[[/images/Cable lineup.jpg|Cable lineup]]
+
+As can be seen, we lined up the KLE/EME connector cables next to the AC part of the new 3-phase assembly. The spliced cable + connectors should end up being as close to the same length as the three-phase AC cable was with connector. It must be at least that length to reach from carge port to KLE/EME, but preferably not much longer, as extra cable will be difficult to find room for.
+
+With the length of the test cable given, we cut the EME cable to the same length, and cut the three-phase cable to be 85cm measured from the black block in the charge socket end. We didn't measure the old test cable but it was cut appx. 8cm from one of the end plugs.
+
+The KLE- and EME connector cables had the outer insulation removed, and they were held together by a strip:
+[[/images/EME KLE connectors.jpg|EME- and KLE connectors]]
+
+
 
 The three-phase assembly had the DC cabling removed. The ground wire from the DC cabling had to be cut to separate them:
 
