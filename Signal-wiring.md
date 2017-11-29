@@ -9,3 +9,5 @@ The ground wires were sealed with a bit of heat-skrink tubing, and the one-way f
 
 We even created a test plug to connect the signals from the charging socket directly to the LIM for test purposes, as the electronics actually wasn't finished at the time:
 [[/images/Signal wiring 3.jpg|Signal wiring 3]] [[/images/Signal wiring 4.jpg|Signal wiring 4]]
+
+The cabling had now been prepared. Next step was to install the new cable assembly in the car.
