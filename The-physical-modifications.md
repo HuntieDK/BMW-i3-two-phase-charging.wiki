@@ -26,7 +26,12 @@ We took great care to ensure good splicing quality and keeping the splicing wate
 The KLE- and EME connector cables had the outer insulation removed, and they were held together by a strip:
 [[/images/EME KLE connectors.jpg|EME- and KLE connectors]]
 
+The shields were twisted together:
+[[Splicing AC 1.jpg|Splicing AC 1]]
 
-
-
+As we wanted the splicing as waterproof as possible, the KLE and EME cables were glued together with hot-melt glue, filling the spaces between the cables:
+[[Splicing AC 1.jpg|Splicing AC 1]]
+ 
+After that, a length of heat shrink tubing was added over the hot melt glue and skrinked. The applied glue should melt again in the process to make a good seal:
+[[Splicing AC 2.jpg|Splicing AC 2]]
 
