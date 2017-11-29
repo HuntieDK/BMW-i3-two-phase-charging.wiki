@@ -47,7 +47,7 @@ The splice was carefully placed on the joined cable end, ensuring that all cores
 The splice was crimped:
 [[/images/Splicing AC 7.jpg|Splicing AC 7]]
 
-Another splice was added and crimped to the live wire going to the EME, and the shield was reduced and shortened so it would fit in a butt splice as well:
+Another splice was added and crimped to the live wire going to the EME, and the shield was reduced and shortened so it would fit in a butt splice as well. The other red live wire (going to the KLE) is kept a bit longer to avoid having all of the splices the same place.
 [[/images/Splicing AC 8.jpg|Splicing AC 8]]
 
 The three-phase cable had about 7cm of the outer insulation removed. The shield was twisted up, and some heat-shrink tubing applied (we even had yellow/green heat-shrink tubing available):
