@@ -35,3 +35,14 @@ As we wanted the splicing as waterproof as possible, the KLE and EME cables were
 After that, a length of heat shrink tubing was added over the hot melt glue and skrinked. The applied glue should melt again in the process to make a good seal:
 [[/images/Splicing AC 3.jpg|Splicing AC 3]]
 
+[[/images/Splicing AC 4.jpg|Splicing AC 4]]
+
+[[/images/Splicing AC 5.jpg|Splicing AC 5]]
+
+[[/images/Splicing AC 6.jpg|Splicing AC 6]]
+
+[[/images/Splicing AC 7.jpg|Splicing AC 7]]
+
+[[/images/Splicing AC 8.jpg|Splicing AC 8]]
+
+[[/images/Splicing AC 9.jpg|Splicing AC 9]]
