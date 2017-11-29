@@ -35,14 +35,21 @@ As we wanted the splicing as waterproof as possible, the KLE and EME cables were
 After that, a length of heat shrink tubing was added over the hot melt glue and skrinked. The applied glue should melt again in the process to make a good seal:
 [[/images/Splicing AC 3.jpg|Splicing AC 3]]
 
+First of all, the neutral wires to the EME and KLE were joined. As the conductors are 6 mm² each, but the butt splices can only hold 6mm², the conductors are halved to appx 3mm² each (this is not a problem, as the reduced cores will only carry 16A):
 [[/images/Splicing AC 4.jpg|Splicing AC 4]]
 
+The outer halves of the conductors were removed. The insulation ends were joined with hot-melt glue much like the outer insulation, and the two other halves of the neutral wires were twisted:
 [[/images/Splicing AC 5.jpg|Splicing AC 5]]
 
+The splice was carefully placed on the joined cable end, ensuring that all cores went into the splice position, and the isolation was well within the butt splice sleeve:
 [[/images/Splicing AC 6.jpg|Splicing AC 6]]
 
+The splice was crimped:
 [[/images/Splicing AC 7.jpg|Splicing AC 7]]
 
+Another splice was added and crimped to the live wire going to the EME, and the shield was reduced and shortened so it would fit in a butt splice as well:
 [[/images/Splicing AC 8.jpg|Splicing AC 8]]
 
+The three-phase cable had about 7cm of the outer insulation removed. The shield was twisted up, and some heat-shrink tubing applied (we even had yellow/green heat-shrink tubing available):
 [[/images/Splicing AC 9.jpg|Splicing AC 9]]
+
