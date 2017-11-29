@@ -1,4 +1,4 @@
-## Cable assembly
+## Cable assembly (AC part)
 
 We started out creating the new spliced cable assembly. We wanted it to work like this:
 [[/images/AC schematics modified.png|AC schematics modified]]
@@ -55,6 +55,16 @@ The three-phase cable had about 7cm of the outer insulation removed. The shield 
 
 We were now ready to join the cable ends. But before doing that, REMEMBER to add one or two longer pieces of glue-walled heat-shrink tubing to the 3-phase cable end (to seal up the whole splice area afterwards)!
 
-The rest of the wires could then be spliced. After the physical crimping, the butt splices were heated with a hot air gun, shrinking and sealing them to the individual wires. Note how the combined brown wires from the KLE/EME cables were connected to the blue wire (neutral) in the 3-phase assembly. The EME live was connected to phase 1 (brown wire) and KLE live was connected to phase 2 (black wire). Don't get confused by the different color codes used in the various cable sets. The grey wire (phase 3) was left open and later sealed.
-[[/images/Splicing AC 10.jpg|Splicing AC 10]]
- 
+The rest of the wires could then be spliced. After the physical crimping, the butt splices were heated with a hot air gun, shrinking and sealing them to the individual wires. Note how the combined brown wires from the KLE/EME cables were connected to the blue wire (neutral) in the 3-phase assembly. The EME live was connected to phase 1 (brown wire) and KLE live was connected to phase 2 (black wire). Don't get confused by the different color codes used in the various cable sets. [[/images/Splicing AC 10.jpg|Splicing AC 10]]
+
+The grey stub had some hot melt glue applied to seal the copper end and some heat-shrink tubing added. The end was heated well through, melting the glue and shrinking the tubing. A better way would be to use a shrinkable end plug instead of this DIY-version.
+[[/images/Splicing AC 11.jpg|Splicing AC 11]]
+
+The outer layers of tubing could now be applied, securing and sealing the whole area, but we decided to wait until the assembly had been tested in the car. In this way, we could perform a burn-in test, checking for hot-spots under full load.
+
+### KLE output stub plug
+The newly created cable assembly would be connected to the EME and KLE inputs, but the KLE also has an output socket. This would need to have a blind plug mounted to keep the KLE sealed and happy. We used the other (short) end of the test cable for this. Outer insulation was removed, and the wire ends were sealed the same way as the grey wire before:
+[[/images/Splicing AC 12.jpg|Splicing AC 12]]
+
+An outer layer of heat-shrink tubing was added, and the stub end plugged with a bit more hot glue. The finished stub plug ended up looking like this (again, more elegant end sealing could've been applied):
+[[/images/KLE stub plug.jpg|KLE stub plug]]
