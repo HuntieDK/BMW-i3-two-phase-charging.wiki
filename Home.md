@@ -6,4 +6,4 @@ Welcome to the BMW-i3-two-phase-charging wiki!
 * [[Design phase (signal wiring)]]
 * [[The electronics]]
 * [[The firmware]]
-* [[The physical modifications]]
+* [[Creating the cable assembly|Cable assembly]]

@@ -53,3 +53,8 @@ Another splice was added and crimped to the live wire going to the EME, and the 
 The three-phase cable had about 7cm of the outer insulation removed. The shield was twisted up, and some heat-shrink tubing applied (we even had yellow/green heat-shrink tubing available):
 [[/images/Splicing AC 9.jpg|Splicing AC 9]]
 
+We were now ready to join the cable ends. But before doing that, REMEMBER to add one or two longer pieces of glue-walled heat-shrink tubing to the 3-phase cable end (to seal up the whole splice area afterwards)!
+
+The rest of the wires could then be spliced. After the physical crimping, the butt splices were heated with a hot air gun, shrinking and sealing them to the individual wires. Note how the combined brown wires from the KLE/EME cables were connected to the blue wire (neutral) in the 3-phase assembly. The EME live was connected to phase 1 (brown wire) and KLE live was connected to phase 2 (black wire). Don't get confused by the different color codes used in the various cable sets. The grey wire (phase 3) was left open and later sealed.
+[[/images/Splicing AC 10.jpg|Splicing AC 10]]
+ 
