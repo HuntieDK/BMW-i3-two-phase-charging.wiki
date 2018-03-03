@@ -36,13 +36,13 @@ As described earlier, the CP signal handles two things; the EVSE signals maximum
 
 The CP signal is routed through relay RE1. When not engaged, the CP signal is routed directly from charge socket to LIM. As mentioned earlier, this has to do with letting the high-frequency PLC signal through when DC charging.
 
-The relay engages whenever the PP resister in the connected cable is measured to be less than 1500Ω by the FET T9. The FET gets its gate signal from the IC5B comparator (described above).
+The relay engages whenever the PP resistor in the connected cable is measured to be less than 1500Ω. The FET T9 which controls the relay, gets its gate signal from the IC5B comparator (described above).
 
 ### EVSE CP signal
 
 When the relay engages, the EVSE CP signal is sent to two circuits. The small circuit consisting of R21, R23, R24 and C10 is an adaption circuit that changes the +/-12V PWM signal to the 0-5V range acceptable by IC6. The values are selected so that the CP_IN signal crosses the internal 1.1V bandgap reference in IC6 when the PWM signal changes polarity. Thus we can get an interrupt whenever the CP signal from the EVSE changes.
 
-The other circuit is T8 and D6 + resistors. This circuit is used to signal to the EVSE to turn on the AC when needed. This is according to the standard for AC charging. The top end of the signal must be pulled down to 9V when a car is present, and down to 6V when charging must start. The two resistors corresponts to these voltages, given that the EVSE has an output impedance of 1kΩ. Thus, IC6 can decide when to turn on the AC from the EVSE.
+The other circuit is T8 and D6 + resistors. This circuit is used to signal to the EVSE to turn on the AC when needed. This is according to the standard for AC charging. The top end of the signal must be pulled down to 9V when a car is present, and down to 6V when charging must start. The two resistors corresponds to these voltages, given that the EVSE has an output impedance of 1kΩ. Thus, IC6 can decide when to turn on the AC from the EVSE.
 
 ### LIM CP signal
 
@@ -60,9 +60,9 @@ Finally we find some overvoltage protection to handle static electricity when co
 D2 in the supply current shorts spikes in the 12V supply, and F1 will blow if the supply is above 18V for too long.
 
 # Summary
-The circuit transforms the PP signal so that a 16A cable will look to the LIM as a 32A cable. Also the CP signal is intercepted in that case, and the IC4 will do the modification of the CP signal from software.
+The circuit transforms the PP signal so that a 16A cable will seem to the LIM as a 32A cable. Also the CP signal is intercepted in that case, and the IC4 will do the modification of the CP signal from software.
 
 # PCB design
-The circuit and PCB designs are both created in KiCad and available in the repo. Some custom component layouts have been added and is taken from the KiCad library also provided.
+The circuit and PCB designs are both created in KiCad and available in the repository. Some custom component layouts have been added and is taken from the KiCad library also provided.
 
 [[Next: The firmware|The firmware]]
