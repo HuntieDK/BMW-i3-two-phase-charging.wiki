@@ -10,4 +10,4 @@ The main tasks of the software is to:
 
 ## LIM PWM signal
 
-[[Next: Installation|Installation]]
+[[Next: Cable assembly (AC wiring)|Cable assembly (AC wiring)]]
