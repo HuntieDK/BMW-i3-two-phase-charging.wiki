@@ -16,7 +16,7 @@ The charge port was unscrewed from the base, allowing us to remove the DC connec
 [[/images/Standard charge port.jpg|Standard charge port]]
 
 In the motor area, unplug the AC cable from the KLE. Also unplug the orange KLE/EME interconnection cable. This cable can be challenging to disconnect from the KLE without removing rear bumper as the space is narrow, so it is difficult to depress the connector flaps and pull the connector out at the same time. We ended up using a wire strip to hold the connector flaps in.
-[[/images/Disconnect old AC cable.jpg|Disconnect old AC cable]]
+[[/images/Disconnect old AC charging cable.jpg|Disconnect old AC charging cable]]
 
 
 Also, the thick yellow/green ground wire from the charge port must be disconnected from the chassis. It is bolted to the chassis in the void to the right of the REX engine. Hard to reach with a wrench but possible. Note that there's one more gounding wire connected to the the chassis here; it will have to be reconnected later as well.
