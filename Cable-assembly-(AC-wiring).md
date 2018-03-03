@@ -60,7 +60,9 @@ The rest of the wires could then be spliced. After the physical crimping, the bu
 The grey stub had some hot melt glue applied to seal the copper end and some heat-shrink tubing added. The end was heated well through, melting the glue and shrinking the tubing. A better way would be to use a shrinkable end plug instead of this DIY-version.
 [[/images/Splicing AC 11.jpg|Splicing AC 11]]
 
-The outer layers of tubing could now be applied, securing and sealing the whole area, but we decided to wait until the assembly had been tested in the car. In this way, we could perform a burn-in test, checking for hot-spots under full load.
+The outer layers of tubing could now be applied, securing and sealing the whole area. Actually we decided to wait until the assembly had been tested in the car. In this way, we could perform a burn-in test, checking for hot-spots under full load. However the end result looked like this:
+[[/images/Finished 2-phase cable.jpg|Finished 2-phase cable]]
+
 
 ### KLE output stub plug
 The newly created cable assembly would be connected to the EME and KLE inputs, but the KLE also has an output socket. This would need to have a blind plug mounted to keep the KLE sealed and happy. We used the other (short) end of the test cable for this. Outer insulation was removed, and the wire ends were sealed the same way as the grey wire before:
