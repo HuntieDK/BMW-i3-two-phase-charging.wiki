@@ -15,6 +15,20 @@ Also, the plate covering the motor in the trunk should be removed (unscrew the e
 The charge port was unscrewed from the base, allowing us to remove the DC connector. Note that the brown ground wire has been cut (end hovers over the orange AC cable in the picture below); this is necessary to be able to remove the old single-phase assembly:
 [[Standard charge port|/images/Standard charge port.jpg]].
 
-In the motor area, unplug the AC cable from the KLE. Also, the thick yellow/green ground wire must be disconnected from the chassis. It is bolted to the chassis in the void to the right of the REX engine.
+In the motor area, unplug the AC cable from the KLE. Also unplug the orange KLE/EME interconnection cable. This cable can be challenging to disconnect from the KLE without removing rear bumper as the space is narrow, so it is difficult to depress the connector flaps and pull the connector out at the same time. We ended up using a wire strip to hold the connector flaps in.
 
-The AC cable is now free in both ends; only held by cable strips in the orange cable guide. Cut all these (you may also 
+Also, the thick yellow/green ground wire from the charge port must be disconnected from the chassis. It is bolted to the chassis in the void to the right of the REX engine. Hard to reach with a wrench but possible. Note that there's one more gounding wire connected to the the chassis here; it will have to be reconnected later as well.
+
+The AC cable is now free in both ends; only held by cable strips in the orange cable guide and the guide in the engine compartment. Cut the strips and remove the AC cable part with care, leaving the DC cable in place.
+
+The new 2-phase AC cable can now be fed back in the same way. It can be a bit difficult to feed the two new connectors back through the opening between engine bay and right panel void - it is best to have a helper during this task.
+
+Connect the two connectors to EME and KLE respectively (make sure to connect them correctly corresponding to phase 1 and 2 connection). Connect the green/yellow ground cable from the new assembly to the bolt where the old ground connection was unbolted. Remember to reconnect the smaller wire as well.
+
+Back at the power inlet, he ground connection for the new assembly must now be joined with the ground wire that was cut earlier. Solder and crimp the connection.
+
+The DC pins of the old cabling can now be mounted in the new connector socket.
+
+All the cabling can now be re-stripped to the orange cable guide and secured in the engine bay.
+
+Even if the electronics haven't been connected yet, you can test that charging works with the new cable. However you will need a 32A three-phase charger to verify that 15-16A is drawn at the two first phases, as the signal-modifying electronics is missing.
