@@ -68,3 +68,5 @@ The newly created cable assembly would be connected to the EME and KLE inputs, b
 
 An outer layer of heat-shrink tubing was added, and the stub end plugged with a bit more hot glue. The finished stub plug ended up looking like this (again, more elegant end sealing could've been applied):
 [[/images/KLE stub plug.jpg|KLE stub plug]]
+
+[[Next: Installation|Installation]]
