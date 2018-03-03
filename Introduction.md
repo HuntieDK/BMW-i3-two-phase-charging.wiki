@@ -1,6 +1,6 @@
 Welcome to the BMW-i3-two-phase-charging wiki!
 
-These pages describe how upgrading the original 60Ah BMW i3 to accept charging from two phases can be accomplished.
+These pages describe how upgrading the original 60Ah BMW i3 to accept charging from two power phases can be accomplished.
 
 Please note that the author takes no responsibility for the information herein and work done based on the description. You need to have electrical, mechanical and electronic skills to perform the physical modification in a safe manner.
 
