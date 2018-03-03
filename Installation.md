@@ -13,7 +13,7 @@ newTIS.info has a description for removing the panel (see link below). In this d
 Also, the plate covering the motor in the trunk should be removed (unscrew the eight allen screws). Take care when handling the screws holding the motor cover page; they are mounted in neoprene nuts that can be damaged.
 
 The charge port was unscrewed from the base, allowing us to remove the DC connector. Note that the brown ground wire has been cut (end hovers over the orange AC cable in the picture below); this is necessary to be able to remove the old single-phase assembly:
-[[Standard charge port|/images/Standard charge port.jpg]].
+[[/images/Standard charge port.jpg|Standard charge port]].
 
 In the motor area, unplug the AC cable from the KLE. Also unplug the orange KLE/EME interconnection cable. This cable can be challenging to disconnect from the KLE without removing rear bumper as the space is narrow, so it is difficult to depress the connector flaps and pull the connector out at the same time. We ended up using a wire strip to hold the connector flaps in.
 
